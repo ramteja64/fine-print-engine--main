@@ -1,0 +1,13 @@
+contract_id,category,g_presence,g_policy,g_risk,g_pages
+C008,Indemnity,Present,Partially compliant,Medium,[3]
+C008,Limitation of liability,Absent,Non-compliant,High,[]
+C008,Termination,Present,Partially compliant,Medium,"[2, 3, 4]"
+C008,Automatic renewal,Absent,Non-compliant,High,[]
+C014,Indemnity,Present,Compliant,Low,"[6, 22, 38, 39, 40]"
+C014,Limitation of liability,Present,Non-compliant,High,"[13, 40]"
+C014,Termination,Present,Partially compliant,Medium,"[2, 4, 12, 13, 16, 18]"
+C014,Automatic renewal,Absent,Non-compliant,High,[]
+C020,Indemnity,Present,Compliant,Low,[3]
+C020,Limitation of liability,Present,Non-compliant,High,[3]
+C020,Termination,Present,Partially compliant,Medium,"[3, 4]"
+C020,Automatic renewal,Absent,Non-compliant,High,[]

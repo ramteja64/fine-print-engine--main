@@ -1,0 +1,109 @@
+contract_id,category,g_presence,g_policy,g_risk,g_pages
+C001,Indemnity,Present,Compliant,Low,"[19, 20]"
+C001,Limitation of liability,Present,Partially compliant,Medium,[22]
+C001,Termination,Present,Partially compliant,Medium,[23]
+C001,Automatic renewal,Present,Partially compliant,Medium,[23]
+C002,Indemnity,Present,Compliant,Low,"[23, 34, 35]"
+C002,Limitation of liability,Present,Non-compliant,High,[35]
+C002,Termination,Present,Partially compliant,Medium,"[39, 40]"
+C002,Automatic renewal,Present,Partially compliant,Medium,[39]
+C003,Indemnity,Present,Partially compliant,Medium,"[7, 15]"
+C003,Limitation of liability,Absent,Non-compliant,High,[]
+C003,Termination,Present,Partially compliant,Medium,"[8, 9, 15]"
+C003,Automatic renewal,Absent,Non-compliant,High,[]
+C004,Indemnity,Present,Partially compliant,Medium,[16]
+C004,Limitation of liability,Absent,Non-compliant,High,[]
+C004,Termination,Present,Partially compliant,Medium,"[13, 15]"
+C004,Automatic renewal,Absent,Non-compliant,High,[]
+C005,Indemnity,Present,Compliant,Low,[7]
+C005,Limitation of liability,Absent,Non-compliant,High,[]
+C005,Termination,Present,Partially compliant,Medium,"[7, 8]"
+C005,Automatic renewal,Absent,Non-compliant,High,[]
+C006,Indemnity,Present,Partially compliant,Medium,[4]
+C006,Limitation of liability,Present,Non-compliant,High,[4]
+C006,Termination,Present,Partially compliant,Medium,"[4, 5]"
+C006,Automatic renewal,Present,Partially compliant,Medium,[4]
+C007,Indemnity,Present,Compliant,Low,"[6, 7]"
+C007,Limitation of liability,Present,Non-compliant,High,[6]
+C007,Termination,Present,Partially compliant,Medium,"[7, 8]"
+C007,Automatic renewal,Present,Partially compliant,Medium,[2]
+C008,Indemnity,Present,Partially compliant,Medium,[3]
+C008,Limitation of liability,Absent,Non-compliant,High,[]
+C008,Termination,Present,Partially compliant,Medium,"[2, 3, 4]"
+C008,Automatic renewal,Absent,Non-compliant,High,[]
+C009,Indemnity,Present,Partially compliant,Medium,"[9, 10, 11]"
+C009,Limitation of liability,Present,Non-compliant,High,[11]
+C009,Termination,Present,Partially compliant,Medium,"[8, 11, 12]"
+C009,Automatic renewal,Absent,Non-compliant,High,[]
+C010,Indemnity,Present,Partially compliant,Medium,"[2, 4, 13]"
+C010,Limitation of liability,Present,Non-compliant,High,[13]
+C010,Termination,Present,Partially compliant,Medium,"[3, 5]"
+C010,Automatic renewal,Absent,Non-compliant,High,[]
+C011,Indemnity,Present,Partially compliant,Medium,"[4, 21]"
+C011,Limitation of liability,Present,Non-compliant,High,[4]
+C011,Termination,Present,Partially compliant,Medium,"[2, 5, 6, 10]"
+C011,Automatic renewal,Present,Partially compliant,Medium,[2]
+C012,Indemnity,Present,Partially compliant,Medium,"[10, 14]"
+C012,Limitation of liability,Absent,Non-compliant,High,[]
+C012,Termination,Present,Partially compliant,Medium,"[1, 4, 6, 7, 8, 9]"
+C012,Automatic renewal,Absent,Non-compliant,High,[]
+C013,Indemnity,Present,Partially compliant,Medium,"[2, 6, 10]"
+C013,Limitation of liability,Present,Non-compliant,High,[6]
+C013,Termination,Present,Partially compliant,Medium,"[2, 3, 4, 7]"
+C013,Automatic renewal,Absent,Non-compliant,High,[]
+C014,Indemnity,Present,Compliant,Low,"[6, 22, 38, 39, 40]"
+C014,Limitation of liability,Present,Non-compliant,High,"[13, 40]"
+C014,Termination,Present,Partially compliant,Medium,"[2, 4, 12, 13, 16, 18]"
+C014,Automatic renewal,Absent,Non-compliant,High,[]
+C015,Indemnity,Present,Compliant,Low,[2]
+C015,Limitation of liability,Absent,Non-compliant,High,[]
+C015,Termination,Present,Non-compliant,High,"[2, 3, 5]"
+C015,Automatic renewal,Absent,Non-compliant,High,[]
+C016,Indemnity,Present,Partially compliant,Medium,[1]
+C016,Limitation of liability,Present,Non-compliant,High,[1]
+C016,Termination,Present,Partially compliant,Medium,"[1, 2]"
+C016,Automatic renewal,Absent,Non-compliant,High,[]
+C017,Indemnity,Present,Partially compliant,Medium,[4]
+C017,Limitation of liability,Absent,Non-compliant,High,[]
+C017,Termination,Absent,Non-compliant,High,[]
+C017,Automatic renewal,Absent,Non-compliant,High,[]
+C018,Indemnity,Present,Partially compliant,Medium,"[7, 8]"
+C018,Limitation of liability,Absent,Non-compliant,High,[]
+C018,Termination,Present,Partially compliant,Medium,"[6, 7, 9]"
+C018,Automatic renewal,Absent,Non-compliant,High,[]
+C019,Indemnity,Present,Compliant,Low,"[6, 21, 22]"
+C019,Limitation of liability,Absent,Non-compliant,High,[]
+C019,Termination,Present,Non-compliant,High,"[6, 7, 8, 12, 16, 17]"
+C019,Automatic renewal,Absent,Non-compliant,High,[]
+C020,Indemnity,Present,Compliant,Low,[3]
+C020,Limitation of liability,Present,Non-compliant,High,[3]
+C020,Termination,Present,Partially compliant,Medium,"[3, 4]"
+C020,Automatic renewal,Absent,Non-compliant,High,[]
+C021,Indemnity,Present,Compliant,Low,"[1, 8, 9, 10]"
+C021,Limitation of liability,Absent,Non-compliant,High,[]
+C021,Termination,Present,Partially compliant,Medium,"[5, 9]"
+C021,Automatic renewal,Absent,Non-compliant,High,[]
+C022,Indemnity,Present,Compliant,Low,"[1, 11, 13]"
+C022,Limitation of liability,Present,Non-compliant,High,[13]
+C022,Termination,Present,Partially compliant,Medium,"[7, 8, 12]"
+C022,Automatic renewal,Absent,Non-compliant,High,[]
+C023,Indemnity,Present,Compliant,Low,"[3, 11, 12, 14]"
+C023,Limitation of liability,Absent,Non-compliant,High,[]
+C023,Termination,Present,Partially compliant,Medium,"[1, 2, 10, 11, 12, 13]"
+C023,Automatic renewal,Absent,Non-compliant,High,[]
+C024,Indemnity,Present,Compliant,Low,"[2, 3, 4]"
+C024,Limitation of liability,Present,Non-compliant,High,[2]
+C024,Termination,Present,Compliant,Low,"[1, 2, 4]"
+C024,Automatic renewal,Present,Partially compliant,Medium,[1]
+C025,Indemnity,Absent,Non-compliant,High,[]
+C025,Limitation of liability,Absent,Non-compliant,High,[]
+C025,Termination,Present,Non-compliant,High,"[1, 2]"
+C025,Automatic renewal,Absent,Non-compliant,High,[]
+C026,Indemnity,Present,Partially compliant,Medium,[12]
+C026,Limitation of liability,Absent,Non-compliant,High,[]
+C026,Termination,Present,Partially compliant,Medium,[14]
+C026,Automatic renewal,Absent,Non-compliant,High,[]
+C027,Indemnity,Present,Compliant,Low,"[2, 3]"
+C027,Limitation of liability,Absent,Non-compliant,High,[]
+C027,Termination,Present,Compliant,Low,"[2, 4, 5]"
+C027,Automatic renewal,Absent,Non-compliant,High,[]

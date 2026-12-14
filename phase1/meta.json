@@ -1,0 +1,16 @@
+{
+ "contracts": [
+  "C008",
+  "C014",
+  "C020"
+ ],
+ "caveats": [
+  "Pilot, not a full evaluation: 3 held-out contracts, 12 clauses, 6 high-risk clauses. One miss moves high-risk recall by 20 points; confidence intervals are very wide.",
+  "Contracts were chosen because real PDFs were available. The seeded draw (C001, C006, C008, C019) could not be used in full: C019 was replaced because the file supplied was a 1-page amendment, not the contract.",
+  "The agent was tuned only on development contracts (C016, C017, C024) and a demo contract (C007). The rule that risk follows the policy result was added after seeing C007 and C017 results.",
+  "Keyword baselines ran on the same real PDFs with PyMuPDF text. The keyword policy guess is deliberately naive (regex rules).",
+  "Reviewer hours = findings a reviewer must open to catch 90% of the answer key's High clauses, times 5 minutes per finding. The 5 minutes is an assumption to replace with timed reviews.",
+  "Gold labels are provisional (Gold_Standard_Ready = N) until independently verified. Gemini output varies slightly between runs (Indemnity on C007 changed between two runs).",
+  "Absent clauses are only reported after a full-document re-read and are flagged for human confirmation."
+ ]
+}

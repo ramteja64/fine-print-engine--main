@@ -1,0 +1,107 @@
+[
+ {
+  "contract_id": "C001",
+  "clause_id": "1.1",
+  "category": "indemnity",
+  "label": 1,
+  "text": "Customer shall indemnify and hold harmless Vendor from any and all claims, losses, and legal fees whatsoever without limitation or cap."
+ },
+ {
+  "contract_id": "C001",
+  "clause_id": "2.1",
+  "category": "liability_cap",
+  "label": 1,
+  "text": "Vendor's total liability shall not exceed $100, whereas Customer's liability under this Agreement shall be unlimited."
+ },
+ {
+  "contract_id": "C001",
+  "clause_id": "3.1",
+  "category": "termination",
+  "label": 0,
+  "text": "Either party may terminate upon 30 days prior written notice if a material breach is not cured within that period."
+ },
+ {
+  "contract_id": "C001",
+  "clause_id": "4.1",
+  "category": "auto_renewal",
+  "label": 1,
+  "text": "This Agreement shall automatically renew for successive three-year terms unless Customer gives written notice at least 180 days before renewal."
+ },
+ {
+  "contract_id": "C001",
+  "clause_id": "5.1",
+  "category": "other",
+  "label": 0,
+  "text": "This Agreement shall be governed by the laws of the State of Delaware without regard to conflict of law principles."
+ },
+ {
+  "contract_id": "C002",
+  "clause_id": "1.1",
+  "category": "indemnity",
+  "label": 0,
+  "text": "Each party agrees to indemnify the other against third-party claims for personal injury or property damage caused by gross negligence, capped at fees paid."
+ },
+ {
+  "contract_id": "C002",
+  "clause_id": "2.1",
+  "category": "liability_cap",
+  "label": 0,
+  "text": "Aggregate liability of either party shall not exceed the fees paid during the 12 months prior to the claim. Consequential damages are excluded."
+ },
+ {
+  "contract_id": "C002",
+  "clause_id": "3.1",
+  "category": "termination",
+  "label": 1,
+  "text": "Customer may not terminate this Agreement prior to the end of the 3-year commitment, and all prepaid fees are strictly non-refundable."
+ },
+ {
+  "contract_id": "C002",
+  "clause_id": "4.1",
+  "category": "auto_renewal",
+  "label": 0,
+  "text": "Upon expiration of the initial 12-month term, renewal requires signed written consent by both parties."
+ },
+ {
+  "contract_id": "C002",
+  "clause_id": "5.1",
+  "category": "other",
+  "label": 0,
+  "text": "All notices must be delivered in writing via certified mail or recognized overnight courier."
+ },
+ {
+  "contract_id": "C003",
+  "clause_id": "1.1",
+  "category": "indemnity",
+  "label": 1,
+  "text": "Client shall defend and indemnify Supplier against all regulatory fines, data claims, and third-party suits regardless of fault."
+ },
+ {
+  "contract_id": "C003",
+  "clause_id": "2.1",
+  "category": "liability_cap",
+  "label": 0,
+  "text": "Neither party's cumulative liability will exceed 1x the annual contract value paid in the preceding twelve months."
+ },
+ {
+  "contract_id": "C003",
+  "clause_id": "3.1",
+  "category": "termination",
+  "label": 0,
+  "text": "Customer may terminate for convenience on 30 days notice and receive a prorated refund of unused subscription fees."
+ },
+ {
+  "contract_id": "C003",
+  "clause_id": "4.1",
+  "category": "auto_renewal",
+  "label": 1,
+  "text": "Subscription automatically renews annually at a 15% price increase unless cancelled 90 days prior to term end."
+ },
+ {
+  "contract_id": "C003",
+  "clause_id": "5.1",
+  "category": "other",
+  "label": 0,
+  "text": "Neither party may assign this Agreement without prior written consent, except in connection with a merger."
+ }
+]
